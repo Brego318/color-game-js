@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Color Game</h1>
+
+<div class="controls">
+    <button onclick="setLevel('easy')">Easy</button>
+    <button onclick="setLevel('medium')">Medium</button>
+    <button onclick="setLevel('hard')">Hard</button>
+</div>
+
+<h2>Guess This Color: <span id="colorDisplay"></span></h2>
+<h3>Score: <span id="score">0</span></h3>
+
+<div id="board" class="board"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
